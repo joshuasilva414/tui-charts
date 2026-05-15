@@ -13,14 +13,16 @@ const renderer = await createCliRenderer({
 
 renderer.root.add(
   LineChart({
-    width: 10,
-    height: 5,
+    width: 20,
+    height: 10,
     backgroundColor: "#5409FF",
     foregroundColor: "#EBFF98",
+    borderStyle: "double",
     data: [
       { x: 0, y: 0 },
-      { x: 4, y: 4 },
-      { x: 8, y: 8 },
+      { x: 4, y: 8 },
+      { x: 8, y: 2 },
+      { x: 10, y: 4 },
     ],
   }),
 );
